@@ -1,6 +1,6 @@
 # petibot
 
-PetiBot est une application permettant de créer, suivre et afficher les résultats de pétitions à choix multiples sur Discord. Elle associe un bot Discord, une API REST et une interface web afin de gérer les votes et les consulter en temps réel.
+PetiBot is an application for creating, tracking, and displaying the results of multiple-choice petitions on Discord. It combines a Discord bot, a REST API, and a web interface to manage and view votes in real time.
 
 ## Running
 Steps:
